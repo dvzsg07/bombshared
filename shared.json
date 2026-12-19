@@ -255591,6 +255591,17 @@
       "Version": "0.68",
       "Tier": 6,
       "RequiredShards": 0
+    },
+    {
+      "SkinID": "skinBoxerBlack",
+      "IsFallback": false,
+      "Hidden": false,
+      "NoGacha": true,
+      "FriendlyName": "Boxer Black",
+      "Rarity": "SPECIAL",
+      "Version": "0.56",
+      "Tier": 6,
+      "RequiredShards": 0
     }
   ],
   "SupportSettings": {
